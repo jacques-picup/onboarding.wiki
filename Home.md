@@ -1,1 +1,2 @@
-Welcome to the onboarding wiki!
+
+[Hello](Developemtn/NewStarterOnboarding/NewStarter.md)
