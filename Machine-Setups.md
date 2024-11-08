@@ -13,9 +13,9 @@ To get going, install the following software:
 * eventstore
 
 ## Cloning the repositories
-[The repository list is here](https://github.com/jacques-picup/onboarding/wiki/Cloning-the-repositorieshttps://github.com/jacques-picup/onboarding/wiki/Cloning-the-repositories)
+[The repository list is here](https://github.com/jacques-picup/onboarding/wiki/Cloning-the-repositories)
 
-[Branching strategy](https://github.com/jacques-picup/onboarding/wiki/Branchinghttps://github.com/jacques-picup/onboarding/wiki/Branching)
+[Branching strategy](https://github.com/jacques-picup/onboarding/wiki/Branching)
 
 # Setup eventstore
 Copy the eventstore folder to your local machine
