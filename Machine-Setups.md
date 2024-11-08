@@ -26,7 +26,7 @@ Edit the EventStore - v2_0.cmd file to reflect the folder that you just created
 cd C:\EventStore\EventStore-OSS-Win-v5.0.10
 EventStore.ClusterNode.exe --run-projections=all --db C:\eventstore\picup-db --log C:\Users\{userName}\DB\EventStore\picup-logs
 ```
-
+[ng-rok and eventostore setup files](https://github.com/jacques-picup/onboarding/tree/main/Setup%20files)
 # Setup ng-rok
 ## Step 1:
 Create a folder in your user for ngrok:
